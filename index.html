@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Listas de Prospecção | Dados Públicos • WhatsApp Ativo</title>
+  <meta name="description" content="Listas de prospecção com dados 100% públicos. WhatsApp ativo e confirmado sem site. Escolha nicho, região e país." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #05080F;
+      --surface: #0C1120;
+      --border: rgba(255,255,255,.08);
+      --border2: rgba(255,255,255,.13);
+      --text: #F0F4FF;
+      --muted: rgba(220,228,255,.68);
+      --muted2: rgba(220,228,255,.42);
+      --accent: #5B4BFF;
+      --accent2: #00C9FF;
+      --green: #0FD98A;
+      --gold: #F5C842;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; overflow-x: hidden; }
+    body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); opacity: .025; pointer-events: none; z-index: 999; }
+    .bg-glow { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .bg-glow span { position: absolute; border-radius: 50%; filter: blur(90px); }
+    .bg-glow span:nth-child(1) { width: 700px; height: 500px; top: -200px; left: -100px; background: radial-gradient(ellipse, rgba(91,75,255,.15), transparent 70%); }
+    .bg-glow span:nth-child(2) { width: 600px; height: 600px; top: -100px; right: -200px; background: radial-gradient(ellipse, rgba(0,201,255,.10), transparent 70%); }
+    .bg-glow span:nth-child(3) { width: 900px; height: 400px; bottom: 0; left: 50%; transform: translateX(-50%); background: radial-gradient(ellipse, rgba(15,217,138,.05), transparent 70%); }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 92vw); margin: 0 auto; position: relative; z-index: 1; }
+
+    header { position: sticky; top: 0; z-index: 100; background: rgba(5,8,15,.75); border-bottom: 1px solid var(--border); backdrop-filter: blur(20px) saturate(180%); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 15px 0; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 11px; }
+    .brand-logo { width: 38px; height: 38px; border-radius: 11px; background: linear-gradient(135deg, var(--accent), var(--accent2)); display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; box-shadow: 0 0 22px rgba(91,75,255,.28); }
+    .brand-text strong { font-family: 'Syne', sans-serif; font-size: 14.5px; font-weight: 700; display: block; }
+    .brand-text small { font-size: 11.5px; color: var(--muted2); }
+    .navlinks { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
+    .navlinks a { font-size: 13.5px; font-weight: 500; color: var(--muted); padding: 8px 11px; border-radius: 10px; transition: all .2s; white-space: nowrap; }
+    .navlinks a:hover { color: var(--text); background: rgba(255,255,255,.06); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border-radius: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 14px; border: 1px solid var(--border2); background: rgba(255,255,255,.07); color: var(--text); cursor: pointer; transition: all .2s; white-space: nowrap; }
+    .btn:hover { background: rgba(255,255,255,.11); transform: translateY(-1px); }
+    .btn-primary { border: none; background: linear-gradient(135deg, #6B5BFF, #00C9FF); box-shadow: 0 8px 30px rgba(91,75,255,.32); }
+    .btn-primary:hover { box-shadow: 0 12px 38px rgba(91,75,255,.48); transform: translateY(-2px); }
+    .btn-wa { border: none; background: linear-gradient(135deg, #25D366, #128C7E); box-shadow: 0 8px 28px rgba(37,211,102,.24); }
+    .btn-wa:hover { box-shadow: 0 12px 36px rgba(37,211,102,.38); transform: translateY(-2px); }
+    .btn-sm { padding: 9px 14px; font-size: 13px; border-radius: 10px; }
+
+    main { padding: 28px 0 80px; }
+
+    .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 16px; margin-bottom: 16px; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+
+    .hero-card { position: relative; overflow: hidden; padding: 42px 38px; border-radius: 24px; border: 1px solid rgba(91,75,255,.22); background: radial-gradient(ellipse 80% 60% at 0% 0%, rgba(91,75,255,.13), transparent 55%), radial-gradient(ellipse 60% 50% at 100% 0%, rgba(0,201,255,.09), transparent 50%), var(--surface); box-shadow: 0 24px 64px rgba(0,0,0,.5); animation: fadeUp .6s ease both; }
+    .hero-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(91,75,255,.5), rgba(0,201,255,.4), transparent); }
+
+    .trust-badge { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; background: rgba(15,217,138,.09); border: 1px solid rgba(15,217,138,.2); color: var(--green); font-size: 12px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase; margin-bottom: 22px; }
+    .trust-badge span { width: 7px; height: 7px; background: var(--green); border-radius: 50%; box-shadow: 0 0 0 3px rgba(15,217,138,.2); animation: pulse 2s infinite; }
+
+    h1 { font-family: 'Syne', sans-serif; font-size: clamp(30px, 3.6vw, 52px); font-weight: 800; line-height: 1.04; letter-spacing: -1.4px; margin-bottom: 18px; }
+    .grad { background: linear-gradient(135deg, #8B7BFF, #00D4FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-lead { font-size: 15.5px; color: var(--muted); max-width: 52ch; margin-bottom: 28px; line-height: 1.65; }
+    .hero-lead strong { color: var(--text); }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+    .mini-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .mini-badge { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 999px; background: rgba(255,255,255,.05); border: 1px solid var(--border2); font-size: 12.5px; font-weight: 500; color: var(--muted); }
+    .dot-green { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(15,217,138,.15); }
+
+    .side-card { padding: 30px; border-radius: 24px; border: 1px solid var(--border); background: var(--surface); display: flex; flex-direction: column; gap: 22px; animation: fadeUp .6s .1s ease both; }
+    .section-label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent2); margin-bottom: 5px; }
+    .side-card h2 { font-family: 'Syne', sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -.3px; margin-bottom: 8px; }
+    .side-card p { font-size: 14px; color: var(--muted); }
+    .step-list { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .step-list li { display: flex; align-items: flex-start; gap: 13px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    .step-num { width: 27px; height: 27px; border-radius: 8px; background: rgba(91,75,255,.14); border: 1px solid rgba(91,75,255,.25); color: #9B8DFF; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .step-list li strong { color: var(--text); }
+    .divider { height: 1px; background: var(--border); }
+
+    /* TRUST */
+    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+    @media (max-width: 700px) { .trust-grid { grid-template-columns: 1fr; } }
+    .trust-card { padding: 26px; border-radius: 20px; border: 1px solid var(--border); background: var(--surface); transition: transform .2s, box-shadow .2s; }
+    .trust-card:hover { transform: translateY(-2px); box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+    .trust-icon { font-size: 28px; margin-bottom: 14px; display: block; }
+    .trust-card h3 { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .trust-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .trust-card.c1 { border-color: rgba(15,217,138,.22); background: linear-gradient(160deg, rgba(15,217,138,.06), var(--surface)); }
+    .trust-card.c2 { border-color: rgba(91,75,255,.22); background: linear-gradient(160deg, rgba(91,75,255,.06), var(--surface)); }
+    .trust-card.c3 { border-color: rgba(245,200,66,.18); background: linear-gradient(160deg, rgba(245,200,66,.05), var(--surface)); }
+
+    /* LEGAL */
+    .legal-box { padding: 32px 36px; border-radius: 24px; border: 1px solid rgba(0,201,255,.18); background: radial-gradient(ellipse 60% 80% at 0% 50%, rgba(0,201,255,.07), transparent 55%), var(--surface); margin-bottom: 16px; }
+    .legal-box h2 { font-family: 'Syne', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -.4px; margin-bottom: 8px; }
+    .legal-box > p { font-size: 15px; color: var(--muted); margin-bottom: 24px; max-width: 58ch; }
+    .legal-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 600px) { .legal-grid { grid-template-columns: 1fr; } }
+    .legal-item { display: flex; align-items: flex-start; gap: 14px; padding: 16px 18px; border-radius: 14px; background: rgba(255,255,255,.04); border: 1px solid var(--border); }
+    .legal-icon { width: 38px; height: 38px; border-radius: 10px; background: rgba(0,201,255,.12); border: 1px solid rgba(0,201,255,.2); display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
+    .legal-item h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+    .legal-item p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .legal-note { margin-top: 18px; padding: 14px 18px; border-radius: 12px; background: rgba(15,217,138,.07); border: 1px solid rgba(15,217,138,.18); font-size: 13.5px; color: rgba(15,217,138,.9); display: flex; align-items: flex-start; gap: 10px; }
+
+    /* PRICING */
+    .section-title { font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800; letter-spacing: -.5px; margin-bottom: 6px; }
+    .section-sub { font-size: 15px; color: var(--muted); margin-bottom: 18px; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+    @media (max-width: 760px) { .pricing-grid { grid-template-columns: 1fr; } }
+    .pricing-card { border-radius: 22px; border: 1px solid var(--border); background: var(--surface); overflow: hidden; transition: transform .2s, box-shadow .2s; }
+    .pricing-card:hover { transform: translateY(-3px); box-shadow: 0 20px 50px rgba(0,0,0,.4); }
+    .pricing-card.featured { border-color: rgba(91,75,255,.3); background: linear-gradient(180deg, rgba(91,75,255,.08), var(--surface) 40%); }
+    .p-head { padding: 22px 22px 16px; border-bottom: 1px solid var(--border); }
+    .p-flag { font-size: 24px; margin-bottom: 8px; display: block; }
+    .p-title { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 700; margin-bottom: 3px; }
+    .p-sub { font-size: 12.5px; color: var(--muted2); }
+    .p-ftag { display: inline-flex; margin-top: 8px; padding: 4px 10px; border-radius: 999px; background: rgba(91,75,255,.18); border: 1px solid rgba(91,75,255,.28); color: #9B8DFF; font-size: 11px; font-weight: 600; }
+    .p-rows { padding: 4px 0; }
+    .p-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 22px; border-bottom: 1px solid rgba(255,255,255,.04); transition: background .15s; }
+    .p-row:hover { background: rgba(255,255,255,.03); }
+    .p-row:last-child { border-bottom: none; }
+    .p-qty { font-size: 14px; font-weight: 500; color: var(--muted); }
+    .p-qty b { color: var(--text); font-weight: 600; }
+    .p-val { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 700; }
+    .p-per { font-size: 11px; color: var(--muted2); }
+    .warn-note { margin-top: 13px; padding: 13px 16px; border-radius: 12px; background: rgba(245,200,66,.07); border: 1px solid rgba(245,200,66,.18); font-size: 13px; color: rgba(245,200,66,.9); display: flex; align-items: flex-start; gap: 9px; }
+
+    /* BOTTOM */
+    .bottom-row { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin: 16px 0; }
+    @media (max-width: 600px) { .bottom-row { grid-template-columns: 1fr; } }
+    .info-block { padding: 26px; border-radius: 20px; border: 1px solid var(--border); background: var(--surface); }
+    .ib-icon { width: 40px; height: 40px; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 19px; margin-bottom: 14px; }
+    .ib-icon.green { background: rgba(15,217,138,.12); border: 1px solid rgba(15,217,138,.2); }
+    .ib-icon.blue { background: rgba(0,201,255,.12); border: 1px solid rgba(0,201,255,.2); }
+    .info-block h3 { font-family: 'Syne', sans-serif; font-size: 16.5px; font-weight: 700; margin-bottom: 8px; }
+    .info-block p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+    /* CTA FINAL */
+    .final-cta { padding: 42px 40px; border-radius: 24px; border: 1px solid rgba(91,75,255,.2); background: radial-gradient(ellipse 70% 80% at 5% 50%, rgba(91,75,255,.12), transparent 55%), radial-gradient(ellipse 60% 80% at 95% 50%, rgba(0,201,255,.09), transparent 55%), var(--surface); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; position: relative; overflow: hidden; }
+    .final-cta::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(91,75,255,.4), rgba(0,201,255,.3), transparent); }
+    .final-cta h2 { font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800; letter-spacing: -.4px; margin-bottom: 6px; }
+    .final-cta p { font-size: 15px; color: var(--muted); }
+    .phone-mono { font-family: ui-monospace, monospace; font-size: 15px; font-weight: 700; color: var(--accent2); background: rgba(0,201,255,.1); border: 1px solid rgba(0,201,255,.2); padding: 4px 10px; border-radius: 7px; display: inline-block; margin-top: 8px; }
+    .final-btns { display: flex; gap: 11px; flex-wrap: wrap; align-items: center; }
+
+    footer { margin-top: 24px; padding: 20px 0; border-top: 1px solid var(--border); text-align: center; font-size: 13px; color: var(--muted2); }
+
+    .sticky-cta { display: none; position: fixed; bottom: 13px; left: 50%; transform: translateX(-50%); width: min(92vw, 440px); z-index: 200; }
+    @media (max-width: 680px) { .sticky-cta { display: block; } }
+    .sticky-bar { display: flex; align-items: center; justify-content: space-between; gap: 11px; padding: 11px 13px; border-radius: 15px; background: rgba(5,8,15,.88); border: 1px solid rgba(255,255,255,.12); backdrop-filter: blur(20px); box-shadow: 0 16px 40px rgba(0,0,0,.55); }
+    .sticky-bar span { font-size: 13px; color: var(--muted); font-weight: 500; }
+    .sticky-bar strong { color: var(--text); }
+
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 3px rgba(15,217,138,.2); } 50% { box-shadow: 0 0 0 6px rgba(15,217,138,.08); } }
+  </style>
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <div class="brand-logo">📋</div>
+        <div class="brand-text">
+          <strong>Listas de Prospecção</strong>
+          <small>Dados públicos • WhatsApp ativo</small>
+        </div>
+      </div>
+      <nav class="navlinks">
+        <a href="#como">Como funciona</a>
+        <a href="#dados">Dados</a>
+        <a href="#valores">Valores</a>
+        <a href="#contato">Contato</a>
+        <a class="btn btn-wa btn-sm" href="https://wa.me/5561992495005?text=Oi!%20Quero%20uma%20lista%20de%20prospec%C3%A7%C3%A3o." target="_blank" rel="noopener">📲 WhatsApp</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-card">
+      <div class="trust-badge"><span></span>Dados 100% públicos e verificados</div>
+      <h1>Encontre clientes que <span class="grad">precisam do seu serviço</span></h1>
+      <p class="hero-lead">
+        Listas de negócios com <strong>WhatsApp ativo</strong> e <strong>confirmados sem site</strong>, montadas com dados extraídos de <strong>fontes públicas e abertas</strong>. Você escolhe o nicho, a região e o país.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/5561992495005?text=Oi!%20Quero%20uma%20lista%20de%20prospec%C3%A7%C3%A3o.%0A%0ANicho:%20____%0APa%C3%ADs:%20____%0ARegi%C3%A3o/Cidade:%20____%0AQuantidade%20(10%2F30%2F50%2F100%2F200):%20____" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn" href="#valores">Ver preços →</a>
+      </div>
+      <div class="mini-badges">
+        <span class="mini-badge"><span class="dot-green"></span>WhatsApp ativo confirmado</span>
+        <span class="mini-badge"><span class="dot-green"></span>Sem site verificado</span>
+        <span class="mini-badge"><span class="dot-green"></span>Qualquer nicho e região</span>
+        <span class="mini-badge"><span class="dot-green"></span>⚡ Entrega em até 3 minutos</span>
+      </div>
+    </div>
+
+    <div class="side-card" id="como">
+      <div>
+        <div class="section-label">Como funciona</div>
+        <h2>Simples e direto</h2>
+        <p>Você me informa o que precisa e eu monto a lista com os dados verificados.</p>
+      </div>
+      <ol class="step-list">
+        <li><span class="step-num">1</span><div>Me chama no WhatsApp com <strong>nicho</strong>, <strong>região</strong> e <strong>quantidade</strong></div></li>
+        <li><span class="step-num">2</span><div>Pagamento via <strong>Pix</strong> — chave enviada no chat</div></li>
+        <li><span class="step-num">3</span><div>Recebe a lista <strong>em até 3 minutos</strong> após o Pix cair ⚡</div></li>
+      </ol>
+      <div class="divider"></div>
+      <p style="font-size:13.5px; color:var(--muted); line-height:1.6">Precisa de um nicho específico? É só pedir. Atendo desde odontologia e advocacia até restaurantes, salões, clínicas e muito mais.</p>
+    </div>
+  </section>
+
+  <!-- TRUST CARDS -->
+  <div class="trust-grid">
+    <div class="trust-card c1">
+      <span class="trust-icon">🔓</span>
+      <h3>Não é golpe — entenda como funciona</h3>
+      <p>Os dados são 100% públicos, acessíveis por qualquer pessoa no Google Maps e diretórios abertos. Eu faço a busca, filtragem e verificação por você, economizando horas de trabalho manual.</p>
+    </div>
+    <div class="trust-card c2">
+      <span class="trust-icon">🛡️</span>
+      <h3>Sem dados vazados ou comprados</h3>
+      <p>Nada vem de vazamentos ou fontes ilegais. Apenas <strong>nome do negócio</strong>, <strong>WhatsApp público</strong> e <strong>confirmação sem site</strong> — informações que os donos deixam visíveis abertamente.</p>
+    </div>
+    <div class="trust-card c3">
+      <span class="trust-icon">✅</span>
+      <h3>Reposição garantida sem custo</h3>
+      <p>Se algum contato estiver inativo ou com erro, me avisa no WhatsApp que eu <strong>atualizo ou substituo sem cobrar a mais</strong>. Manda o nome ou um print para eu localizar rápido.</p>
+    </div>
+  </div>
+
+  <!-- LEGAL DATA -->
+  <div class="legal-box" id="dados">
+    <div class="section-label">Transparência total</div>
+    <h2>O que você recebe na lista</h2>
+    <p>Apenas dados <strong>públicos e comerciais</strong> — informações que os próprios estabelecimentos disponibilizam abertamente. Nada de dados pessoais ou sensíveis.</p>
+    <div class="legal-grid">
+      <div class="legal-item">
+        <div class="legal-icon">🏢</div>
+        <div><h4>Nome do estabelecimento</h4><p>Razão social ou nome fantasia conforme cadastrado publicamente.</p></div>
+      </div>
+      <div class="legal-item">
+        <div class="legal-icon">📱</div>
+        <div><h4>WhatsApp comercial</h4><p>Número público do negócio, verificado como ativo antes da entrega.</p></div>
+      </div>
+      <div class="legal-item">
+        <div class="legal-icon">📍</div>
+        <div><h4>Região / cidade</h4><p>Localização pública conforme divulgado pelo próprio estabelecimento.</p></div>
+      </div>
+      <div class="legal-item">
+        <div class="legal-icon">🔍</div>
+        <div><h4>Confirmação sem site</h4><p>Verificado que o negócio não possui presença digital — lead qualificado para você oferecer seu serviço.</p></div>
+      </div>
+    </div>
+    <div class="legal-note">
+      <span>ℹ️</span>
+      <span><strong>Sem CPF, e-mail pessoal, endereço residencial ou dados sensíveis.</strong> Apenas informações comerciais públicas que qualquer pessoa encontraria manualmente.</span>
+    </div>
+  </div>
+
+  <!-- PRICING -->
+  <section id="valores">
+    <div class="section-label">Preços</div>
+    <div class="section-title">Quanto custa?</div>
+    <div class="section-sub">Escolha a quantidade e a região. Quanto mais contatos, menor o custo por unidade.</div>
+
+    <!-- RECOMENDAÇÃO -->
+    <div style="margin-bottom:18px; padding:24px 28px; border-radius:20px; border:2px solid rgba(15,217,138,.3); background: linear-gradient(135deg, rgba(15,217,138,.08), rgba(15,217,138,.03)); display:flex; align-items:flex-start; gap:18px; flex-wrap:wrap;">
+      <div style="font-size:32px; line-height:1.2; flex-shrink:0;">👋</div>
+      <div>
+        <div style="font-family:'Syne',sans-serif; font-size:17px; font-weight:800; color:var(--green); margin-bottom:8px;">Minha recomendação: comece pelo pacote de R$ 15</div>
+        <p style="font-size:14.5px; color:var(--muted); line-height:1.7; max-width:64ch; margin-bottom:14px;">
+          Se é a primeira vez, te recomendo testar com a lista de <strong style="color:var(--text)">10 contatos por R$ 15</strong> — sem risco.
+          Você vê a qualidade na prática antes de investir mais. E se qualquer número estiver inválido ou fora do perfil,
+          <strong style="color:var(--text)">eu reponho sem custo</strong>. É só me mandar o nome do contato ou um print no WhatsApp.
+        </p>
+        <a class="btn btn-wa" href="https://wa.me/5561992495005?text=Oi!%20Quero%20testar%20a%20lista%20de%20R%24%2015%20(10%20contatos).%0A%0ANicho:%20____%0ARegi%C3%A3o/Cidade:%20____" target="_blank" rel="noopener" style="display:inline-flex;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Quero testar por R$ 15
+        </a>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card featured">
+        <div class="p-head">
+          <span class="p-flag">🇧🇷</span>
+          <div class="p-title">Brasil</div>
+          <div class="p-sub">Todo o território nacional</div>
+          <div class="p-ftag">✦ Mais pedido</div>
+        </div>
+        <div class="p-rows">
+          <div class="p-row"><div class="p-qty"><b>10</b> contatos</div><div><div class="p-val">R$ 15</div><div class="p-per">R$ 1,50 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>30</b> contatos</div><div><div class="p-val">R$ 40</div><div class="p-per">R$ 1,33 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>50</b> contatos</div><div><div class="p-val">R$ 60</div><div class="p-per">R$ 1,20 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>100</b> contatos</div><div><div class="p-val">R$ 100</div><div class="p-per">R$ 1,00 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>200</b> contatos</div><div><div class="p-val">R$ 180</div><div class="p-per">R$ 0,90 / contato</div></div></div>
+        </div>
+      </div>
+      <div class="pricing-card">
+        <div class="p-head">
+          <span class="p-flag">🌎</span>
+          <div class="p-title">América Latina</div>
+          <div class="p-sub">Exceto Brasil</div>
+        </div>
+        <div class="p-rows">
+          <div class="p-row"><div class="p-qty"><b>10</b> contatos</div><div><div class="p-val">R$ 20</div><div class="p-per">R$ 2,00 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>50</b> contatos</div><div><div class="p-val">R$ 80</div><div class="p-per">R$ 1,60 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>100</b> contatos</div><div><div class="p-val">R$ 140</div><div class="p-per">R$ 1,40 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>200</b> contatos</div><div><div class="p-val">R$ 250</div><div class="p-per">R$ 1,25 / contato</div></div></div>
+        </div>
+      </div>
+      <div class="pricing-card">
+        <div class="p-head">
+          <span class="p-flag">🇺🇸🇨🇦🇪🇺</span>
+          <div class="p-title">EUA / Canadá / Europa</div>
+          <div class="p-sub">Mercados internacionais</div>
+        </div>
+        <div class="p-rows">
+          <div class="p-row"><div class="p-qty"><b>10</b> contatos</div><div><div class="p-val">R$ 30</div><div class="p-per">R$ 3,00 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>50</b> contatos</div><div><div class="p-val">R$ 120</div><div class="p-per">R$ 2,40 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>100</b> contatos</div><div><div class="p-val">R$ 220</div><div class="p-per">R$ 2,20 / contato</div></div></div>
+          <div class="p-row"><div class="p-qty"><b>200</b> contatos</div><div><div class="p-val">R$ 400</div><div class="p-per">R$ 2,00 / contato</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="warn-note"><span>⚠️</span><span>O valor pode variar em nichos muito específicos (cidade pequena + segmentação rara). Me chama no WhatsApp para um orçamento exato.</span></div>
+  </section>
+
+  <!-- BOTTOM ROW -->
+  <div class="bottom-row">
+    <div class="info-block">
+      <div class="ib-icon green">💳</div>
+      <h3>Pagamento via Pix</h3>
+      <p>Somente Pix. Após confirmar o pedido no WhatsApp, envio a chave para pagamento. Rápido e sem complicação.</p>
+    </div>
+    <div class="info-block" style="border-color:rgba(0,201,255,.22); background: linear-gradient(160deg, rgba(0,201,255,.06), var(--surface));">
+      <div class="ib-icon blue">⚡</div>
+      <h3>Entrega em até 3 minutos</h3>
+      <p>Após a confirmação do Pix, a lista chega no seu WhatsApp em <strong>até 3 minutos</strong>, em formato organizado e pronto para usar.</p>
+    </div>
+  </div>
+
+  <!-- CTA FINAL -->
+  <div class="final-cta" id="contato">
+    <div>
+      <h2>Pronto para começar?</h2>
+      <p>Me chama no WhatsApp com o nicho, região e quantidade que precisa.</p>
+      <div class="phone-mono">📞 61 99249-5005</div>
+    </div>
+    <div class="final-btns">
+      <a class="btn btn-wa" href="https://wa.me/5561992495005?text=Oi!%20Quero%20uma%20lista%20de%20prospec%C3%A7%C3%A3o.%0A%0ANicho:%20____%0APa%C3%ADs:%20____%0ARegi%C3%A3o/Cidade:%20____%0AQuantidade%20(10%2F30%2F50%2F100%2F200):%20____" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chamar no WhatsApp
+      </a>
+      <a class="btn" href="#inicio">⬆ Voltar ao topo</a>
+    </div>
+  </div>
+
+  <footer>© <span id="year"></span> Listas de Prospecção &nbsp;·&nbsp; WhatsApp: 61 99249-5005</footer>
+</main>
+
+<div class="sticky-cta" aria-hidden="true">
+  <div class="sticky-bar">
+    <span>PV WhatsApp: <strong>61 99249-5005</strong></span>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/5561992495005?text=Oi!%20Quero%20uma%20lista." target="_blank" rel="noopener">📲 WhatsApp</a>
+  </div>
+</div>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
